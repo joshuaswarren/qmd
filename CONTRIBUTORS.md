@@ -41,6 +41,7 @@
 - [@jamescherry01](https://github.com/jamescherry01)
 - [@jamesrisberg](https://github.com/jamesrisberg)
 - [@jdvmi00](https://github.com/jdvmi00)
+- [@jm-g](https://github.com/jm-g)
 - [@jmilinovich](https://github.com/jmilinovich)
 - [@joelev](https://github.com/joelev)
 - [@JohnRichardEnders](https://github.com/JohnRichardEnders)
